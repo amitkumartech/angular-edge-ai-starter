@@ -1,3 +1,18 @@
 import { Routes } from '@angular/router';
+import { FaceDetect } from './face-detect/face-detect';
+import { ImageClassifier } from './image-classifier/image-classifier';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+  {
+    path: 'face-detect',
+    component: FaceDetect,
+  },
+    {
+    path: 'image-classification',
+    component: ImageClassifier,
+  },
+  {
+    path: '**',
+    redirectTo: 'image-classification', // fallback
+  },
+];
