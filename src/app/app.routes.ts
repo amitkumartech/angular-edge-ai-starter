@@ -1,13 +1,13 @@
 import { Routes } from '@angular/router';
-import { FaceDetect } from './face-detect/face-detect';
+import { FaceDetectWithSignals } from './face-detect-with-signals/face-detect-with-signals';
 import { ImageClassifier } from './image-classifier/image-classifier';
 
 export const routes: Routes = [
   {
     path: 'face-detect',
-    component: FaceDetect,
+    component: FaceDetectWithSignals,
   },
-    {
+  {
     path: 'image-classification',
     component: ImageClassifier,
   },

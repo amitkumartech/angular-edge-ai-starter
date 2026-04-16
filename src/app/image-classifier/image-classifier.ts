@@ -85,7 +85,7 @@ export class ImageClassifier implements OnInit {
 
   // ✅ Load model with WASM backend
   async loadModel() {
-    try {
+    try { 
       setWasmPaths('wasm/');
 
       await tf.setBackend('wasm');
